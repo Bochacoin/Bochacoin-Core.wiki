@@ -27,3 +27,8 @@ Substitute it with your own values and without the “<>”s
 **VPS Remote wallet install**
   
 5. Log in to your VPS console as root or sudo user and copy paste lines:
+  
+cd ~
+  
+sudo apt-get update
+  
