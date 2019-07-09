@@ -13,3 +13,17 @@ The basic reasoning for these requirements is that, you get to keep your GLB in 
 Configuration:
 1. Using the control wallet, enter the debug console (Tools > Debug console) and type the following command: masternode genkey (This will be the masternode’s privkey. We’ll use this later…)
 2. Using the control wallet still, enter the following command: getaccountaddress chooseAnyNameForYourMasternode
+3. Now contact team and ask to send collateral to your address,will be generated  masternode outputs (This gets the proof of transaction of sending 10,000 BOCHA)
+4. Still on the main computer, go into the Bochacoin data directory, by default in Windows it’ll be %Appdata%/bochacoin or Linux (Ubuntu) ~/.bochacoin
+  
+Find masternode.conf and add the following line to it:
+  
+<Name of Masternode(Use the name you entered earlier for simplicity)> :28001 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
+  
+Example: MN1 31.14.135.27:23500 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1
+  
+Substitute it with your own values and without the “<>”s
+  
+**VPS Remote wallet install**
+  
+5. Log in to your VPS console as root or sudo user and copy paste lines:
