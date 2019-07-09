@@ -8,7 +8,7 @@ First the basic requirements:
   
 
 (For security reasons, you’re are going to need a different IP for each masternode you plan to host)
-The basic reasoning for these requirements is that, you get to keep your GLB in your local wallet and host your masternode remotely, securely.
+The basic reasoning for these requirements is that, you get to keep your BOCHA in your local wallet and host your masternode remotely, securely.
   
 Configuration:
 1. Using the control wallet, enter the debug console (Tools > Debug console) and type the following command: masternode genkey (This will be the masternode’s privkey. We’ll use this later…)
