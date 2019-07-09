@@ -13,7 +13,7 @@ The basic reasoning for these requirements is that, you get to keep your GLB in 
 Configuration:
 1. Using the control wallet, enter the debug console (Tools > Debug console) and type the following command: masternode genkey (This will be the masternode’s privkey. We’ll use this later…)
 2. Using the control wallet still, enter the following command: getaccountaddress chooseAnyNameForYourMasternode
-3. Now contact team "live on discord" or via mail to info@bochacoin.com or by telegram and ask to send collateral to your address,will be generated  masternode outputs (This gets the proof of transaction of sending 10,000 BOCHA)
+3. Now contact team "live on discord" or via mail to info@bochacoin.com ,and ask to send collateral to your address,will be generated  masternode outputs (This gets the proof of transaction of sending 10,000 BOCHA)
 4. Still on the main computer, go into the Bochacoin data directory, by default in Windows it’ll be %Appdata%/bochacoin or Linux (Ubuntu) ~/.bochacoin
   
 Find masternode.conf and add the following line to it:
