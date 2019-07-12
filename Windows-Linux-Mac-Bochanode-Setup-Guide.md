@@ -18,6 +18,6 @@ Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then pa
 
 masternode=1
 
-masternodedeprivkey=(BOCHA PRIVKEY)
+masternodeprivkey=(BOCHA PRIVKEY)
 
 externalip=(yourpublicIP)
