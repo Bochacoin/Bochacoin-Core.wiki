@@ -60,5 +60,19 @@ Make sure to replace rpcuser and rpcpassword with your own.
 6)to exit the editor press Ctrl+o, enter and Ctrl+x
   
 **Start your bochanode:**
+  
+7)Now, you need to finally start these things in this order – Start the daemon client in the VPS:
+  
+cd ~ && ./bochacoin/./bochacoind -daemon
+  
+Now, restart Control wallet (local wallet), go to Bochanode tab, select patriotnode and press "Start alias"
+  
+The following should appear: “Alias: “ “Successfully started patriotnode”,
+  
+– Back in the VPS (remote wallet) and check bochanode status
+  
+./bochacoin/./bochacoin-cli bochanode status
+  
+You should see something like:
 
   
