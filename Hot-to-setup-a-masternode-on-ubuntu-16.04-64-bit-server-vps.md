@@ -28,9 +28,5 @@ Substitute it with your own values and without the “<>”s
   
 5. Log in to your VPS console as root or sudo user and copy paste lines:
   
-cd ~
-  
-sudo apt-get update
-  
 cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential libtool bsdmainutils autotools-dev autoconf pkg-config automake python3 libssl-dev libgmp-dev libzmq3-dev libevent-dev libboost-all-dev software-properties-common -y && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y
   
