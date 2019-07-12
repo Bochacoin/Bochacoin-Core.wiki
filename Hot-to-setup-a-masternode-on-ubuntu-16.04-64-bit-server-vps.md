@@ -37,30 +37,21 @@ nano ~/.bochacoin/bochacoin.conf
 Make the config look like this:
   
 rpcuser=longrandomusername
-  
 
-rpcpassword=longerrandompassword
-  
+rpcpassword=longerrandompassword  
 
-rpcallowip=127.0.0.1
-  
+rpcallowip=127.0.0.1  
 
-server=1
-  
+server=1  
 
-daemon=1
-  
+daemon=1  
 
-logtimestamps=1
-  
+logtimestamps=1  
 
-maxconnections=256
-  
+maxconnections=256  
 
-patriotnode=1
-  
+masternode=1  
 
-patriotnodeprivkey=Result of Step 1
-  
+patriotnodeprivkey=Result of Step 1  
 
   
