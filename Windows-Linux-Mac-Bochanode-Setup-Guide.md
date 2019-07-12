@@ -6,7 +6,7 @@
   
 Go to Tools -> Debug Console.
 
-In the Console window enter getaccountaddress PN and copy the result.
+In the Console window enter getaccountaddress MN and copy the result.
 
 This is your BOCHANODE DEPOSIT ADDRESS, where **the team** will deposit 10,000 coins to create a bochanode.
 
