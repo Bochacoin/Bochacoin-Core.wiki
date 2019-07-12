@@ -57,11 +57,11 @@ masternodeprivkey=Result of Step 1
   
 Make sure to replace rpcuser and rpcpassword with your own.
 
-6)to exit the editor press Ctrl+o, enter and Ctrl+x
+6.to exit the editor press Ctrl+o, enter and Ctrl+x
   
 **Start your bochanode:**
   
-7)Now, you need to finally start these things in this order – Start the daemon client in the VPS:
+7.Now, you need to finally start these things in this order – Start the daemon client in the VPS:
   
 cd ~ && ./bochacoin/./bochacoind -daemon
   
@@ -76,12 +76,26 @@ The following should appear: “Alias: “ “Successfully started patriotnode�
 You should see something like:
   
 {
+  
+
 “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
+  
+
 “outputidx” : 0,
+  
+
 “netaddr” : “45.11.111.111:15110”,
+  
+
 “addr” : “B6fujc45645645445645R7TiCwexx1LA1”,
+  
+
 “status” : 4,
+  
+
 “message” : “bochanode successfully started”
+  
+
 }
   
 Congratulations! You have successfully created your bochanode!
