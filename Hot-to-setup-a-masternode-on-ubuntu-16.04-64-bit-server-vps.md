@@ -52,6 +52,13 @@ maxconnections=256
 
 masternode=1  
 
-patriotnodeprivkey=Result of Step 1  
+masternodeprivkey=Result of Step 1  
+
+  
+Make sure to replace rpcuser and rpcpassword with your own.
+
+6)to exit the editor press Ctrl+o, enter and Ctrl+x
+  
+**Start your bochanode:**
 
   
