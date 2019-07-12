@@ -57,11 +57,11 @@ masternodeprivkey=Result of Step 1
   
 Make sure to replace rpcuser and rpcpassword with your own.
 
-6.to exit the editor press Ctrl+o, enter and Ctrl+x
+6. to exit the editor press Ctrl+o, enter and Ctrl+x
   
 **Start your bochanode:**
   
-7.Now, you need to finally start these things in this order – Start the daemon client in the VPS:
+7. Now, you need to finally start these things in this order – Start the daemon client in the VPS:
   
 cd ~ && ./bochacoin/./bochacoind -daemon
   
