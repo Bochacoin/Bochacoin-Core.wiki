@@ -79,9 +79,11 @@ You should see something like:
 “txhash” : “334545645643534534324238908f36ff4456454dfffff51311”,
 “outputidx” : 0,
 “netaddr” : “45.11.111.111:15110”,
-“addr” : “G6fujc45645645445645R7TiCwexx1LA1”,
+“addr” : “B6fujc45645645445645R7TiCwexx1LA1”,
 “status” : 4,
-“message” : “Patriotnode successfully started”
+“message” : “bochanode successfully started”
 }
+  
+Congratulations! You have successfully created your bochanode!
 
   
