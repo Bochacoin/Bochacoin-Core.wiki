@@ -8,7 +8,7 @@ Go to Tools -> Debug Console.
 
 In the Console window enter getaccountaddress MN and copy the result.
 
-This is your BOCHANODE DEPOSIT ADDRESS, where **the team** will deposit 10,000 coins to create a bochanode.
+This is your BOCHANODE DEPOSIT ADDRESS, where **with windows wallet only you** will deposit 10,000 coins to create a bochanode.
 
 Team will send 10,000 BOCHA exactly to this address. No more, no less.
 
