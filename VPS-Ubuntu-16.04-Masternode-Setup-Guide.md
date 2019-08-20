@@ -67,7 +67,7 @@ cd ~ && ./bochacoin/./bochacoind -daemon
   
 Now, restart Control wallet (local wallet), go to Bochanode tab, select patriotnode and press "Start alias"
   
-The following should appear: “Alias: “ “Successfully started patriotnode”,
+The following should appear: “Alias: “ “Successfully started Bochanode”,
   
 – Back in the VPS (remote wallet) and check bochanode status
   
