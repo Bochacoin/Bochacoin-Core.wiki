@@ -1,7 +1,7 @@
 This guide is for a single masternode, on a Ubuntu 16.04 64bit server (VPS) running headless and will be controlled from the wallet on your local computer (Control wallet). The wallet on the the VPS will be referred to as the Remote wallet. You will need your server details for progressing through this guide.
 
 First the basic requirements:
-1. 10,000 BOCHA "Masternodes can be set up only from coins bought from Bochacoin team"
+1. 10,000 BOCHA "Masternodes can be set up only if u have a windows wallet as cold wallet"
 2. A main computer (Your everyday computer) – This will run the control wallet, hold your collateral 10,000 BOCHA and can be turned on and off without affecting the masternode.
 3. Masternode Server (VPS – The computer that will be on 24/7)
 4. A unique IP address for your VPS / Remote wallet
